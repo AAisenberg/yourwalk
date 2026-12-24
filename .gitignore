@@ -16,7 +16,7 @@ web/.env.local
 .DS_Store
 Thumbs.db
 
-# Notion sync session state (local only; see .cursor/rules/yourwalk-notion-sync.mdc)
+# Notion sync session state (local only; see the notion-sync skill)
 .cursor/notion-session.json
 
 # IDE / Editor
